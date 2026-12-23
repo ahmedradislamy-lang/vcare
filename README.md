@@ -4,6 +4,14 @@ VCare is a Flutter app for booking doctor appointments. A patient signs in, brow
 
 The app is built around a clean feature split: each feature owns its data source, its bloc and its screens, and the widgets never talk to the network directly.
 
+## Screenshots
+
+| Home | Login |
+| --- | --- |
+| ![Doctor list](docs/screenshots/home.png) | ![Login](docs/screenshots/login.png) |
+
+Both are the release web build running on the demo data.
+
 ## Screens
 
 | Screen | What it does |
